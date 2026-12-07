@@ -1,0 +1,21 @@
+# MATLAB / Simulink gecici ve derleme dosyalari
+slprj/
+*.slxc
+*.slx.r*
+*.slx.autosave
+*.mdl.r*
+*.mdl.autosave
+*.asv
+*.m~
+*.mex*
+*.p
+*.log
+
+# Opsiyonel: .slx modeli build_eeg_to_sine_model.m ile otomatik uretildigi icin
+# dilerseniz asagidaki satirin basindaki '#' isaretini kaldirabilirsiniz:
+# eeg_to_sine.slx
+
+# Isletim sistemi dosyalari
+.DS_Store
+Thumbs.db
+desktop.ini
